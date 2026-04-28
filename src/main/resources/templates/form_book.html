@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>form</h2>
+<form th:object="${bookList}" th:action="@{/books/save}" method="post">
+    <input type="hidden" th:field=""><br>
+    <div>title</div>
+
+    <input ><br>
+    <div>author</div>
+    <input><br>
+    <div>date</div>
+    <input><br><br>
+    <button >save</button>
+</form>
+</body>
+</html>

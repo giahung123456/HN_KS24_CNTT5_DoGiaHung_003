@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en" xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<a th:href="@{/books/form}">thêm sách</a>
+<h2>danh sách book</h2>
+<table border="1">
+    <tr>
+        <th>stt</th>
+        <th>title</th>
+        <th>author</th>
+        <th>date</th>
+        <th>action</th>
+    </tr>
+    <tr th:each="${bookList}">
+        <td th:text=""></td>
+        <td th:text=""></td>
+        <td th:text=""></td>
+        <td th:text=""></td>
+        <td></td>
+    </tr>
+</table>
+</body>
+</html>
